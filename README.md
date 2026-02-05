@@ -62,4 +62,8 @@ Description field is mandatory.
 
 ## Deployment
 
-Application deployed on Render.
+Live Demo (Render):
+https://items-api-6.onrender.com/items
+
+Note: Data is stored in-memory using ArrayList, so it resets when the application restarts.
+You can add items first using POST /items and then verify using GET APIs.
