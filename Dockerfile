@@ -8,4 +8,4 @@ RUN chmod +x mvnw && ./mvnw clean package
 
 EXPOSE 8080
 
-CMD ["java","-jar","ecom/itemsapi-0.0.1-SNAPSHOT.jar"]
+CMD ["java","-jar","target/ecom-0.0.1-SNAPSHOT.jar"]
